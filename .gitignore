@@ -1,0 +1,24 @@
+# Generated presentations and previews
+*.pptx
+*.png
+sample_output.pptx
+sample_render.png
+auto_render.png
+
+# Local conversion caches
+.auto_img2pptx/
+.img2pptx_assets/
+generic_assets/
+refined_assets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local/private configs
+*.local.json
+
+# Keep the public sample
+!examples/
+!examples/sample_infographic.png

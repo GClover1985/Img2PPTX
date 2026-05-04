@@ -1,0 +1,13 @@
+{
+  "source": "examples/sample_infographic.png",
+  "output": "sample_output.pptx",
+  "render": "sample_render.png",
+  "font": "Microsoft YaHei",
+  "min_conf": 0.5,
+  "min_font_size": 5.5,
+  "max_font_size": 44,
+  "font_scale": 1.0,
+  "preserve_dense": false,
+  "preserve_chart_labels": false,
+  "no_render": false
+}
